@@ -1,3 +1,5 @@
+The data was used to do this project: https://s3.amazonaws.com/tripdata/2019-citibike-tripdata.zip
+
 Query 1: Which stations have the most unpredictable usage throughout the day?
 
 This analysis aims to identify bike stations whose usage patterns are the least
